@@ -1,0 +1,49 @@
+{
+  "n_A": 11932,
+  "n_B": 12068,
+  "srm_p_value": 0.38,
+  "conv_A": 3.63,
+  "conv_B": 4.16,
+  "abs_lift_pp": 0.53,
+  "rel_lift_pct": 14.6,
+  "ci95_pp": [
+    0.04,
+    1.02
+  ],
+  "z": 2.13,
+  "p_conversion": 0.0336,
+  "rpu_A": 2.555,
+  "rpu_B": 2.837,
+  "p_revenue": 0.1463,
+  "rpu_diff_ci95": [
+    -0.091,
+    0.678
+  ],
+  "n_per_group_for_10pct_mde": 44346,
+  "segments": [
+    {
+      "device": "desktop",
+      "n": 7485,
+      "conv_A": 4.45,
+      "conv_B": 4.34,
+      "rel_lift_pct": -2.3,
+      "p_bonferroni": 1
+    },
+    {
+      "device": "mobile",
+      "n": 14849,
+      "conv_A": 3.25,
+      "conv_B": 4.06,
+      "rel_lift_pct": 24.9,
+      "p_bonferroni": 0.0257
+    },
+    {
+      "device": "tablet",
+      "n": 1666,
+      "conv_A": 3.3,
+      "conv_B": 4.25,
+      "rel_lift_pct": 28.9,
+      "p_bonferroni": 0.9209
+    }
+  ]
+}
